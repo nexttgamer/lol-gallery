@@ -1567,7 +1567,8 @@ body[data-transition="scope"] .page.live::before{
     </div>
     <div class="rarity-row" id="rarityRow">
       <!-- GEN:RARITY_PILLS -->
-      <div class="rarity-pill" style="--rc:#888888"><span class="dot"></span>SELECT <span class="num">3</span></div>
+      <div class="rarity-pill" style="--rc:#FF4655"><span class="dot"></span>EXCLUSIVE <span class="num">2</span></div>
+      <div class="rarity-pill" style="--rc:#B34DFF"><span class="dot"></span>ULTRA <span class="num">1</span></div>
       <!-- /GEN:RARITY_PILLS -->
     </div>
     <div class="skin-toolbar">
@@ -1583,13 +1584,36 @@ body[data-transition="scope"] .page.live::before{
     </div>
     <div class="skin-grid stagger" id="skinGrid">
       <!-- GEN:SKINS_GRID -->
-      <div style="grid-column:1/-1;text-align:center;padding:60px;font-family:'JetBrains Mono',monospace;color:#768079;letter-spacing:3px;text-transform:uppercase;font-size:0.8rem">// no weapon skins on file</div>
+      <div class="skin-card exclusive" style="--tier-c:#FF4655" data-weapontype="rifle">
+        <div class="skin-img-wrap"><img src="https://media.valorant-api.com/weaponskins/285c6731-4451-b930-7a3d-c5a736d00f5e/displayicon.png" alt="Glitchpop Bulldog" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.opacity=0"></div>
+        <div class="skin-name">GLITCHPOP BULLDOG</div>
+        <div class="skin-tier">EXCLUSIVE</div>
+      </div>
+      <div class="skin-card exclusive" style="--tier-c:#FF4655" data-weapontype="rifle">
+        <div class="skin-img-wrap"><img src="https://media.valorant-api.com/weaponskins/2a049f35-4bcd-af25-21fd-ec942e2d5007/displayicon.png" alt="Prime Guardian" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.opacity=0"></div>
+        <div class="skin-name">PRIME GUARDIAN</div>
+        <div class="skin-tier">EXCLUSIVE</div>
+      </div>
+      <div class="skin-card" style="--tier-c:#B34DFF" data-weapontype="heavy">
+        <div class="skin-img-wrap"><img src="https://media.valorant-api.com/weaponskins/bd647d56-4542-19cd-e1ed-4fb429c78cf9/displayicon.png" alt="Neo Frontier Odin" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.opacity=0"></div>
+        <div class="skin-name">NEO FRONTIER ODIN</div>
+        <div class="skin-tier">ULTRA</div>
+      </div>
       <!-- /GEN:SKINS_GRID -->
     </div>
   </section>
 
   <!-- AUX (BUDDIES / SPRAYS / CARDS / TITLES) -->
-  <!-- GEN:AUX_SECTIONS --><!-- /GEN:AUX_SECTIONS -->
+  <!-- GEN:AUX_SECTIONS -->
+  <section class="section reveal">
+    <div class="section-head">
+      <div class="section-title">INVENTORY EXTRAS</div>
+      <div class="section-sub">COUNTS ONLY · ASSET DETAILS PENDING</div>
+    </div>
+    <div class="loot-grid stagger" style="grid-template-columns:repeat(1,1fr)">
+      <div class="loot-card" style="--c:#B34DFF"><div class="val" data-count="3">0</div><div class="lbl">GUN BUDDIES</div></div>
+    </div>
+  </section><!-- /GEN:AUX_SECTIONS -->
 
   <!-- FINAL CTA -->
   <section class="final-cta">
@@ -1647,7 +1671,7 @@ body[data-transition="scope"] .page.live::before{
 window.__MUSIC_URL = "https://nexttgamer.github.io/lol-gallery/music/valorant-track.mp3";
 const ACC = {
   agents: [{"name":"Killjoy","img":"https://media.valorant-api.com/agents/1e58de9c-4950-5125-93e9-a0aee9f98746/fullportrait.png","tag":"SENTINEL"},{"name":"Cypher","img":"https://media.valorant-api.com/agents/117ed9e3-49f3-6512-3ccf-0cada7e3823b/fullportrait.png","tag":"SENTINEL"},{"name":"Raze","img":"https://media.valorant-api.com/agents/f94c3b30-42be-e959-889c-5aa313dba261/fullportrait.png","tag":"DUELIST"},{"name":"Neon","img":"https://media.valorant-api.com/agents/bb2a4828-46eb-8cd1-e765-15848195d751/fullportrait.png","tag":"DUELIST"}],
-  skins: [],
+  skins: [{"name":"Glitchpop Bulldog","img":"https://media.valorant-api.com/weaponskins/285c6731-4451-b930-7a3d-c5a736d00f5e/displayicon.png","tier":"exclusive","tierLabel":"EXCLUSIVE","tierColor":"#FF4655","weaponType":"rifle"},{"name":"Prime Guardian","img":"https://media.valorant-api.com/weaponskins/2a049f35-4bcd-af25-21fd-ec942e2d5007/displayicon.png","tier":"exclusive","tierLabel":"EXCLUSIVE","tierColor":"#FF4655","weaponType":"rifle"},{"name":"Neo Frontier Odin","img":"https://media.valorant-api.com/weaponskins/bd647d56-4542-19cd-e1ed-4fb429c78cf9/displayicon.png","tier":"ultra","tierLabel":"ULTRA","tierColor":"#B34DFF","weaponType":"heavy"}],
   buddies: [], sprays: [], cards: [], titles: [],
   meta: {
     region: "AP",
